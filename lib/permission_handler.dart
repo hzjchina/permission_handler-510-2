@@ -45,7 +45,7 @@ extension PermissionActions on Permission {
   /// been grant access before.
   ///
   /// Returns the new [PermissionStatus].
-  Future<PermissionStatus> request() async {
+  Future<PermissionStatus?> request() async {
     return (await [this].request())[this];
   }
 }

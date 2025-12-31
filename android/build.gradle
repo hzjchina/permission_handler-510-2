@@ -23,6 +23,7 @@ rootProject.allprojects {
 apply plugin: 'com.android.library'
 
 android {
+    namespace = "com.baseflow.permissionhandler"
     compileSdkVersion 33
 
     defaultConfig {
